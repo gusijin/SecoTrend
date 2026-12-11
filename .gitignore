@@ -5,6 +5,7 @@ node_modules/
 
 # Expo
 .idea
+.workbuddy
 .expo/
 dist/
 web-build/
