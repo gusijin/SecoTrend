@@ -3,41 +3,63 @@
 # dependencies
 node_modules/
 
-# Expo
-.idea
-.workbuddy
+# Expo / Metro
 .expo/
+.expo-shared/
 dist/
 web-build/
 expo-env.d.ts
+.metro-health-check*
 
-# Native
+# generated native folders (expo prebuild)
+/ios
+/android
 .kotlin/
+.gradle/
+local.properties
+
+# native signing & build outputs
 *.orig.*
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
 *.mobileprovision
+*.pem
+*.apk
+*.aab
+*.ipa
 
-# Metro
-.metro-health-check*
+# IDE / editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+*.swp
+*~
 
-# debug
+# WorkBuddy
+.workbuddy
+
+# debug / logs
 npm-debug.*
 yarn-debug.*
 yarn-error.*
-
-# macOS
-.DS_Store
-*.pem
+pnpm-debug.*
+*.log
+logs/
 
 # local env files
-.env*.local
+.env
+.env.*
+!.env.example
 
-# typescript
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# test / cache
+coverage/
 *.tsbuildinfo
-
-# generated native folders
-/ios
-/android
